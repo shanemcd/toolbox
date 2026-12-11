@@ -506,7 +506,7 @@ Makefile variables:
 - `MYBOX_IMAGE` - Container image name (default: quay.io/shanemcd/mybox)
 - `MYBOX_VERSION` - Image tag (default: current date YYYYMMDD)
 - `DESKTOP` - Desktop variant: "kinoite" (KDE, default) or "silverblue" (GNOME)
-- `FEDORA_VERSION` - Fedora version to use (default: 43)
+- `FEDORA_VERSION` - Fedora version to use (default: 45)
 - `CONTAINER_RUNTIME` - Use "podman" (default) or "docker"
 
 ### VM Configuration (libvirt)

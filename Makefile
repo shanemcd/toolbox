@@ -22,7 +22,7 @@ TART_CPU ?= 4
 
 # Desktop environment: "kinoite" (KDE) or "silverblue" (GNOME)
 DESKTOP ?= kinoite
-FEDORA_VERSION ?= 44
+FEDORA_VERSION ?= 45
 BASE_IMAGE_KINOITE := quay.io/fedora-ostree-desktops/kinoite:$(FEDORA_VERSION)
 BASE_IMAGE_SILVERBLUE := quay.io/fedora-ostree-desktops/silverblue:$(FEDORA_VERSION)
 
